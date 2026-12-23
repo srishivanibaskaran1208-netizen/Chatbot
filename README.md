@@ -1,4 +1,4 @@
-# 💬 AI Chatbot
+# AI Chatbot
 
 A web chatbot built with Python, Streamlit and Google Gemini.
 
